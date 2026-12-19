@@ -79,8 +79,8 @@ outputs:
 
 runs:
   using: "docker"
-  # Railo engine v2.9.0, pinned by digest so this tag always runs the same image.
-  image: "docker://ghcr.io/iwebai/railo@sha256:99b854ddd046e6d8446e75db76d1666ce9ea3e53c0449901b5a55557f09596e6"
+  # Railo engine v2.9.1, pinned by digest so this tag always runs the same image.
+  image: "docker://ghcr.io/iwebai/railo@sha256:58fc0aa64ebb6d8313efacf972c415da13a1cb5dca83bc597c6fbd9ee512b0f1"
   env:
     GITHUB_TOKEN: ${{ inputs.github_token }}
     INPUT_MODE: "fix-gate"
