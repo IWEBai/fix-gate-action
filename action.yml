@@ -1,5 +1,5 @@
 name: "Fix Gate"
-description: "Verifies a security-fix pull request: finding gone, nothing new, files parse, tests pass, guard holds against known bypasses. Rule-based, on your runner."
+description: "Checks a security-fix PR: finding gone, nothing new, files parse, Python guard vs bypasses. Shows your tests_result if given."
 author: "Railo"
 branding:
   icon: "check-square"
@@ -79,8 +79,8 @@ outputs:
 
 runs:
   using: "docker"
-  # Railo engine v2.9.1, pinned by digest so this tag always runs the same image.
-  image: "docker://ghcr.io/iwebai/railo@sha256:58fc0aa64ebb6d8313efacf972c415da13a1cb5dca83bc597c6fbd9ee512b0f1"
+  # Railo engine v2.10.1, pinned by digest so this tag always runs the same image.
+  image: "docker://ghcr.io/iwebai/railo@sha256:7c9c696414dbb99346b33b51438ca06c97c74349fb4b82567e95f8fbe45af8bf"
   env:
     GITHUB_TOKEN: ${{ inputs.github_token }}
     INPUT_MODE: "fix-gate"
